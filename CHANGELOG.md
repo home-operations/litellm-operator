@@ -1,5 +1,48 @@
 # Changelog
 
+## [0.0.29](https://github.com/home-operations/litellm-operator/compare/0.0.28...0.0.29) (2026-12-12)
+
+
+### Continuous Integration
+
+* **release:** compress image layers with zstd ([ace42b1](https://github.com/home-operations/litellm-operator/commit/ace42b1f00b359c3f7750b3e37c9460514bc991f))
+
+
+### Miscellaneous Chores
+
+* **github-action:** update action googleapis/release-please-action (v5.0.0 → v5.0.1) ([#291](https://github.com/home-operations/litellm-operator/issues/291)) ([7a11501](https://github.com/home-operations/litellm-operator/commit/7a11501c7b13e3825b3926522e30b31487e962cf))
+* **github-action:** update action jdx/mise-action (v5.2.10 → v5.3.0) ([#267](https://github.com/home-operations/litellm-operator/issues/267)) ([fb6555a](https://github.com/home-operations/litellm-operator/commit/fb6555a764276aa2a39883789d5527ed988e12b0))
+* **github-action:** update action jdx/mise-action (v5.2.8 → v5.2.9) ([#263](https://github.com/home-operations/litellm-operator/issues/263)) ([2746b70](https://github.com/home-operations/litellm-operator/commit/2746b701fa480e14414f616771665299001023a3))
+* **github-action:** update action jdx/mise-action (v5.3.0 → v5.4.0) ([#277](https://github.com/home-operations/litellm-operator/issues/277)) ([9489f8d](https://github.com/home-operations/litellm-operator/commit/9489f8d3e73d3099fdab06321bcc30b93bf2f592))
+* **github-action:** update action jdx/mise-action (v5.5.0 → v5.6.0) ([#289](https://github.com/home-operations/litellm-operator/issues/289)) ([63b139b](https://github.com/home-operations/litellm-operator/commit/63b139b84eae0f4b77ecf282a10b8b7ee777f0f6))
+* **github-action:** update github-actions ([#266](https://github.com/home-operations/litellm-operator/issues/266)) ([06d71bf](https://github.com/home-operations/litellm-operator/commit/06d71bfbedbe594c913e35c9bd5291684216f324))
+* **github-action:** update github-actions ([#281](https://github.com/home-operations/litellm-operator/issues/281)) ([58a18ea](https://github.com/home-operations/litellm-operator/commit/58a18ea30becea18a0d8e070662d208621d94252))
+* **github-release:** update release helm-unittest/helm-unittest (v1.2.1 → v1.3.0) ([#274](https://github.com/home-operations/litellm-operator/issues/274)) ([c71748c](https://github.com/home-operations/litellm-operator/commit/c71748cf678ef32a925f03aa81d036fb58a105ad))
+* **go:** update kubernetes monorepo (v0.37.2 → v0.37.3) ([#268](https://github.com/home-operations/litellm-operator/issues/268)) ([65ad568](https://github.com/home-operations/litellm-operator/commit/65ad568b9d40f7e0e3c9f718bc665839daf60b61))
+* **go:** update kubernetes monorepo (v0.37.3 → v0.37.4) ([#287](https://github.com/home-operations/litellm-operator/issues/287)) ([539b0bf](https://github.com/home-operations/litellm-operator/commit/539b0bfb5ee38ba8a30f79f2b526ea514e8e1010))
+* **go:** update module github.com/defilantech/llmkube (v0.10.18 → v0.10.19) ([#264](https://github.com/home-operations/litellm-operator/issues/264)) ([460c92a](https://github.com/home-operations/litellm-operator/commit/460c92ad00fee38f7bc4a6e8dfcb17c72e7aca4c))
+* **go:** update module github.com/onsi/ginkgo/v2 (v2.34.0 → v2.35.0) ([#278](https://github.com/home-operations/litellm-operator/issues/278)) ([5aa7a8d](https://github.com/home-operations/litellm-operator/commit/5aa7a8dd313a18dcc61c068c8249ce76f372bc43))
+* **go:** update module github.com/onsi/ginkgo/v2 (v2.35.0 → v2.36.0) ([#285](https://github.com/home-operations/litellm-operator/issues/285)) ([f4824a5](https://github.com/home-operations/litellm-operator/commit/f4824a5830bc5e69f3f295ed370438676fa9c37a))
+* **go:** update module github.com/onsi/gomega (v1.44.0 → v1.45.0) ([#286](https://github.com/home-operations/litellm-operator/issues/286)) ([07baf2a](https://github.com/home-operations/litellm-operator/commit/07baf2a5ed828e810435bdc0cdb055d7f31e0755))
+* **mise:** install oxfmt from GitHub releases ([#260](https://github.com/home-operations/litellm-operator/issues/260)) ([0653cc3](https://github.com/home-operations/litellm-operator/commit/0653cc3dea0bb2ec86e690ab18e1e40064842247))
+* **mise:** update mise tools ([#276](https://github.com/home-operations/litellm-operator/issues/276)) ([260e77a](https://github.com/home-operations/litellm-operator/commit/260e77a06f522c6365e7ab5dd76ff0342a2a64a2))
+* **mise:** update mise tools ([#290](https://github.com/home-operations/litellm-operator/issues/290)) ([1d625f5](https://github.com/home-operations/litellm-operator/commit/1d625f51e7ce2753b12a1da77037db970c95b76c))
+* **mise:** update tool cosign (3.1.4 → 3.1.5) ([#273](https://github.com/home-operations/litellm-operator/issues/273)) ([c61b50b](https://github.com/home-operations/litellm-operator/commit/c61b50bbf8b482bcfb82be02d29163859c53d7cc))
+* **mise:** update tool go (1.27.4 → 1.27.5) ([#292](https://github.com/home-operations/litellm-operator/issues/292)) ([c58a6e6](https://github.com/home-operations/litellm-operator/commit/c58a6e685067d1e6b83a750b8337e5c2dc404f9b))
+* **mise:** update tool go:golang.org/x/vuln/cmd/govulncheck (1.9.0 → v1.10.0) ([#261](https://github.com/home-operations/litellm-operator/issues/261)) ([dbe4c10](https://github.com/home-operations/litellm-operator/commit/dbe4c1082afd4e9c7279478e2c019e4eb908f96e))
+* **mise:** update tool golangci-lint (2.15.0 → 2.16.0) ([#294](https://github.com/home-operations/litellm-operator/issues/294)) ([2d1deae](https://github.com/home-operations/litellm-operator/commit/2d1deae32028a1d59c28a6067d5180e643a23e52))
+* **mise:** update tool helm (4.3.2 → 4.3.3) ([#288](https://github.com/home-operations/litellm-operator/issues/288)) ([1a0fc86](https://github.com/home-operations/litellm-operator/commit/1a0fc86ecf03bbc967ed41cd6e5617ef8c141a0f))
+* **mise:** update tool helm-docs (1.14.2 → 1.15.0) ([#279](https://github.com/home-operations/litellm-operator/issues/279)) ([3e70fae](https://github.com/home-operations/litellm-operator/commit/3e70faeee0ee6978cef9d9a7c5f599a7d71daac2))
+* **mise:** update tool helm-docs (1.15.0 → 1.15.1) ([#280](https://github.com/home-operations/litellm-operator/issues/280)) ([84b4748](https://github.com/home-operations/litellm-operator/commit/84b4748172895aed44d4e789441cd450a233fc2b))
+* **mise:** update tool kubectl (1.37.2 → 1.37.3) ([#275](https://github.com/home-operations/litellm-operator/issues/275)) ([041cdc7](https://github.com/home-operations/litellm-operator/commit/041cdc780a4baffac9c219898eb3147f4496af15))
+* **mise:** update tool kubectl (1.37.3 → 1.37.4) ([#293](https://github.com/home-operations/litellm-operator/issues/293)) ([7d08334](https://github.com/home-operations/litellm-operator/commit/7d083347f65dd43c31ab3d7e9ae226c8ec10035e))
+* **mise:** update tool lefthook (2.2.2 → 2.2.3) ([#272](https://github.com/home-operations/litellm-operator/issues/272)) ([340ac6b](https://github.com/home-operations/litellm-operator/commit/340ac6b39fa7eab87478ddb644e02a84fbf0d44f))
+* **mise:** update tool lefthook (2.2.4 → 2.3.0) ([#283](https://github.com/home-operations/litellm-operator/issues/283)) ([0f5ad2c](https://github.com/home-operations/litellm-operator/commit/0f5ad2cb7e852299df9a533169daba9beac5ecb0))
+* **mise:** update tool lefthook (2.3.0 → 2.3.1) ([#284](https://github.com/home-operations/litellm-operator/issues/284)) ([970854a](https://github.com/home-operations/litellm-operator/commit/970854a06ed6443dc5ae754065c01994893caed3))
+* **mise:** update tool setup-envtest (0.25.2 → 0.25.3) ([#265](https://github.com/home-operations/litellm-operator/issues/265)) ([0d426d2](https://github.com/home-operations/litellm-operator/commit/0d426d287e7aadae96d956009fa33282db7bf0e0))
+* **mise:** update tool zizmor (1.32.0 → 1.33.0) ([#270](https://github.com/home-operations/litellm-operator/issues/270)) ([116c4e5](https://github.com/home-operations/litellm-operator/commit/116c4e579ed8ae8479335386554d7c7c60c14b58))
+* **mise:** update tool zizmor (1.33.0 → 1.33.1) ([#271](https://github.com/home-operations/litellm-operator/issues/271)) ([794f5d0](https://github.com/home-operations/litellm-operator/commit/794f5d018588ad9797679fed5ffc00415acabd26))
+
 ## [0.0.28](https://github.com/home-operations/litellm-operator/compare/0.0.27...0.0.28) (2026-11-17)
 
 
