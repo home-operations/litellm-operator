@@ -15,7 +15,7 @@ lefthook = "2.3.2"
 "github:oxc-project/oxc" = { version = "0.72.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
 setup-envtest = "0.25.3"
 "aqua:dadav/helm-schema" = "0.23.5"
-yq = "4.54.3"
+yq = "4.55.1"
 zizmor = "1.33.1"
 
 [tasks.manifests]
