@@ -3,24 +3,27 @@
 lockfile_version = 4
 
 [[tools."aqua:dadav/helm-schema"]]
-version = "0.23.5"
+version = "0.25.0"
 backend = "aqua:dadav/helm-schema"
-specifiers = ["0.23.5"]
+specifiers = ["0.25.0"]
 
 [tools."aqua:dadav/helm-schema"."platforms.linux-arm64"]
-checksum = "sha256:9685fb7b11de591aebe0bcd62b84edbeb6ae190876078ca42cbed7116acd9f21"
-url = "https://github.com/dadav/helm-schema/releases/download/0.23.5/helm-schema_0.23.5_Linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/dadav/helm-schema/releases/assets/527236177"
+checksum = "sha256:1be8e73913c6b120387e145f4c6638627ec5706bb92f0d3b216f90fa3d677102"
+checksum_source = "mise-versions"
+url = "https://github.com/dadav/helm-schema/releases/download/0.25.0/helm-schema_0.25.0_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/dadav/helm-schema/releases/assets/886758229"
 
 [tools."aqua:dadav/helm-schema"."platforms.linux-x64"]
-checksum = "sha256:b6e5334de9651a06b5fc7af573a114fda5177ee13d4c3dc59e3b6f21d0695552"
-url = "https://github.com/dadav/helm-schema/releases/download/0.23.5/helm-schema_0.23.5_Linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/dadav/helm-schema/releases/assets/527236175"
+checksum = "sha256:f7a60e52d049e3c5be59e294fe47f993870f691da98e7a0a5bd4f090a59724ab"
+checksum_source = "mise-versions"
+url = "https://github.com/dadav/helm-schema/releases/download/0.25.0/helm-schema_0.25.0_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/dadav/helm-schema/releases/assets/886758232"
 
 [tools."aqua:dadav/helm-schema"."platforms.macos-arm64"]
-checksum = "sha256:f64911ec568699772272db58bd1aba047c739933b026f1f1a7235141862ed54e"
-url = "https://github.com/dadav/helm-schema/releases/download/0.23.5/helm-schema_0.23.5_Darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/dadav/helm-schema/releases/assets/527236153"
+checksum = "sha256:6313ef9d683184f314ba333798d07c5d97d3cb92f0efbab98de046b4e684df4f"
+checksum_source = "mise-versions"
+url = "https://github.com/dadav/helm-schema/releases/download/0.25.0/helm-schema_0.25.0_Darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/dadav/helm-schema/releases/assets/886758165"
 
 [[tools.cosign]]
 version = "3.1.6"
@@ -46,30 +49,30 @@ url_api = "https://api.github.com/repos/sigstore/cosign/releases/assets/79328359
 provenance = "cosign"
 
 [[tools."github:oxc-project/oxc"]]
-version = "0.72.0"
+version = "0.84.0"
 backend = "github:oxc-project/oxc"
-specifiers = ["0.72.0"]
+specifiers = ["0.84.0"]
 
 [tools."github:oxc-project/oxc".options]
 matching_regex = "^oxfmt-"
 version_prefix = "oxfmt_v"
 
 [tools."github:oxc-project/oxc"."platforms.linux-arm64"]
-checksum = "sha256:eaf0a09a4022d9e5247c9bd021edbc1c8dfa63135fbf60989473ef86381f6715"
-url = "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.72.0/oxfmt-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/612320370"
+checksum = "sha256:b7d94cac8eaa08a7c2cb5ead923e468f04867355e1eb0fdf428cde39ab8d8143"
+url = "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.84.0/oxfmt-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/917446922"
 provenance = "github-attestations"
 
 [tools."github:oxc-project/oxc"."platforms.linux-x64"]
-checksum = "sha256:79ac743aa36a91c26e54caa649ed64150ea4f8d36a60518424f156d67d55fe73"
-url = "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.72.0/oxfmt-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/612320456"
+checksum = "sha256:7e80198fcf4a3f93989615cea0d0d3f06987dd71595a676f9c92330571e44ade"
+url = "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.84.0/oxfmt-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/917447118"
 provenance = "github-attestations"
 
 [tools."github:oxc-project/oxc"."platforms.macos-arm64"]
-checksum = "sha256:7ec5c56444c116cbcda08277537e109900b17e335d07d7798e7b124cf8e34c86"
-url = "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.72.0/oxfmt-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/612320363"
+checksum = "sha256:d3d58f282033233f1cba71b52839098ce4ae27699fa62ab93e71c3f61538d01e"
+url = "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.84.0/oxfmt-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/917446932"
 provenance = "github-attestations"
 
 [[tools.go]]
@@ -201,24 +204,27 @@ url = "https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-da
 url_api = "https://api.github.com/repos/kubernetes-sigs/kind/releases/assets/531396417"
 
 [[tools.kube-controller-tools]]
-version = "0.22.0"
+version = "0.23.0"
 backend = "github:kubernetes-sigs/controller-tools"
-specifiers = ["v0.22.0"]
+specifiers = ["v0.23.0"]
 
 [tools.kube-controller-tools."platforms.linux-arm64"]
-checksum = "sha256:c5151f30c3a51ddc8d722c18c263b495dae994ca246e9fa8994b1d4c95f3253a"
-url = "https://github.com/kubernetes-sigs/controller-tools/releases/download/v0.22.0/controller-gen-linux-arm64"
-url_api = "https://api.github.com/repos/kubernetes-sigs/controller-tools/releases/assets/541008620"
+checksum = "sha256:9610184a2bc4b7f6f680e0d558f7976848f745ba3eeb3feb2340fbe15e96ce02"
+checksum_source = "mise-versions"
+url = "https://github.com/kubernetes-sigs/controller-tools/releases/download/v0.23.0/controller-gen-linux-arm64"
+url_api = "https://api.github.com/repos/kubernetes-sigs/controller-tools/releases/assets/644519140"
 
 [tools.kube-controller-tools."platforms.linux-x64"]
-checksum = "sha256:a7d671f0e0da07a67b3a1618a6cab50353dffea5625cd2d8a8b3e18bacb497e6"
-url = "https://github.com/kubernetes-sigs/controller-tools/releases/download/v0.22.0/controller-gen-linux-amd64"
-url_api = "https://api.github.com/repos/kubernetes-sigs/controller-tools/releases/assets/541008622"
+checksum = "sha256:849fc06f331c18ea4dcffd3f9c7e0d8d4a51013b57bbe60bc726fc125f9784a3"
+checksum_source = "mise-versions"
+url = "https://github.com/kubernetes-sigs/controller-tools/releases/download/v0.23.0/controller-gen-linux-amd64"
+url_api = "https://api.github.com/repos/kubernetes-sigs/controller-tools/releases/assets/644519134"
 
 [tools.kube-controller-tools."platforms.macos-arm64"]
-checksum = "sha256:5e0d7c16ed9cc0ae887c02ebf5244a2739495c93eeaa7b20ccdd3abb20a53846"
-url = "https://github.com/kubernetes-sigs/controller-tools/releases/download/v0.22.0/controller-gen-darwin-arm64"
-url_api = "https://api.github.com/repos/kubernetes-sigs/controller-tools/releases/assets/541008621"
+checksum = "sha256:4ac93bd254c07adabf6f6f88524da690f07b6004305a00ff37571ea6224ee944"
+checksum_source = "mise-versions"
+url = "https://github.com/kubernetes-sigs/controller-tools/releases/download/v0.23.0/controller-gen-darwin-arm64"
+url_api = "https://api.github.com/repos/kubernetes-sigs/controller-tools/releases/assets/644519132"
 
 [[tools.kubectl]]
 version = "1.38.0"
